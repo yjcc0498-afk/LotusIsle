@@ -1,0 +1,17 @@
+struct Torrent {
+    float hash(float2 p){
+        float3 q=frac(p.xyx*float3(.1031,.103,.0973));
+        q+=dot(q,q.yzx+33.33);
+        return frac((q.x+q.y)*q.z);
+    }
+    float n(float2 p){
+        float2 a=floor(p),u=frac(p);
+        u=u*u*(3.-2.*u);
+        return lerp(lerp(hash(a),hash(a+float2(1,0)),u.x),
+                    lerp(hash(a+float2(0,1)),hash(a+1.),u.x),u.y);
+    }
+};
+Torrent w;
+float sec=FlowTime.x;
+float3 tint=lerp(float3(.96,1.02,1.09),float3(1.21,.83,.72),Season.z);
+tint*=1.-.37*Season.y-.56*FlowTime.y;
