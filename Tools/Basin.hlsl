@@ -1,0 +1,25 @@
+// Impact breaks into a frothy, elliptic front and reflected ripples.
+float2 p=Pos.yx*.01+float2(50.2,5.58);
+float2 q=p-float2(-.12,.33);
+float2 noiseV=float2(w.n(2.51*p+sec*.73),w.n(5.*p-sec*.81))-.5;
+float2 drift=q+.14*noiseV;
+float depth=length(p/float2(2.52,2.31));
+float impact=length(float2(max(abs(drift.x)-.91,0.),drift.y*1.28));
+float dist=length(drift*float2(.73,1.29));
+float2 flow=float2(6.1*p.x,dist*5.4-2.35*sec);
+float foamNoise=.46*w.n(flow)+.35*w.n(flow*2.77)+.19*w.n(flow*8.14);
+float foam=(1.-smoothstep(.05,1.15,impact+.71*(.53-foamNoise)))*smoothstep(.17,.66,foamNoise+.19-.16*impact);
+float rings=pow(saturate(.5+.5*sin(24.*dist-8.4*sec+2.*noiseV.x)),6.)*exp(-1.08*dist);
+float fleck=pow(saturate(.5+.5*sin(12.*p.y+sec*2.+6.*noiseV.x+5.*noiseV.y)),7.);
+float shore=smoothstep(.56,1.05,depth);
+float bedNoise=.63*w.n(p*3.7+.23*noiseV)+.37*w.n(p*11.7);
+float3 bottom=lerp(float3(.014,.074,.072),float3(.046,.176,.145),bedNoise);
+float3 sky=lerp(float3(.091,.183,.211),float3(.25,.37,.39),foamNoise);
+float viewCos=max(.07,normalize(EyeLoc-Pos).z);
+float fresnel=.035+.965*pow(1.-viewCos,4.5);
+float3 body=lerp(bottom,sky,.19+.49*fresnel);
+float caustic=pow(saturate(1.-abs(w.n(p*5.+noiseV*.7+sec*.11)-w.n(p*4.1-noiseV*.4))*7.),5.);
+body+=float3(.047,.079,.049)*caustic*shore*(1.-foam);
+float edge=smoothstep(.77,1.,depth+.051*noiseV.y);
+float3 radiance=tint*(body*(1.-.23*edge)+.025*fleck+.12*rings+foam*float3(.49,.67,.68));
+float opacity=lerp(.89,.53,edge)+foam*.08;

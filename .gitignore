@@ -1,0 +1,48 @@
+# Unreal build products and local state. Keep Build/ icons and packaging inputs.
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.log
+*.pdb
+*.dmp
+
+# Packaged builds and complete regression galleries are local outputs.
+/Release/
+/ReleaseV*/
+/Preview/
+/PreviewV*/
+/LotusIsle-*-Win64.zip*
+/Windows/
+*.zip.tmp
+
+# IDE and machine settings
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.VC.db
+*.VC.opendb
+*.user
+*.code-workspace
+Thumbs.db
+.DS_Store
+.env
+.env.*
+!.env.example
+/Config/DefaultCrypto.ini
+/Config/DefaultEditorPerProjectUserSettings.ini
+/Build/Android/*.keystore
+*.pfx
+
+# Python and Blender
+__pycache__/
+*.py[cod]
+.venv/
+*.blend[0-9]*
+/Tools/PeopleReview/*
+!/Tools/PeopleReview/crafted-Traveler34-quarter.png
+!/Tools/PeopleReview/crafted-Tang34-quarter.png
+!/Tools/PeopleReview/crafted-Lu34-quarter.png

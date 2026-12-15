@@ -1,0 +1,23 @@
+* text=auto
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+
+# Preserve Unreal, DCC, texture, sound and font files byte-for-byte.
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.uexp binary
+*.blend binary
+*.fbx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.exr binary
+*.wav binary
+*.ogg binary
+*.ttf binary
+*.otf binary

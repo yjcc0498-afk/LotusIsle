@@ -1,0 +1,2909 @@
+{
+  "Traveler34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 56420,
+    "polygons": 52745,
+    "surface": {
+      "corners": 214596,
+      "corner_vertices_sha256": "cea1a450d9fa744ac87004ce5d515fe8bdbed8c61976ee0d09b3adc063cd79f2",
+      "polygon_starts_and_materials_sha256": "a72c5d479bd0a83004e3177fa0eb1b3f55d5aadade6212c22b35d1fbe989c585",
+      "color_srgb8_rgba_sha256": "b81a5d2d23390841d5ef971dad33176b6e3eaf266d7965ab2050d2da3a5c36d4"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 28128,
+      "Skin35": 5342,
+      "Hair35": 10063,
+      "Metal35": 3876,
+      "Leather35": 3244,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -17.01,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -17.01,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -25.92,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -25.92,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -29.16,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          -29.16,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -9.72,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          -9.72,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -14.58,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          -14.58,
+          23.924999,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          17.01,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          17.01,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          25.92,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          25.92,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          29.16,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          29.16,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          9.72,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          9.72,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          14.58,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          14.58,
+          23.924999,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -8.91,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -8.91,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -8.91,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          8.91,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          8.91,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          8.91,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "8b3bae51587890c5e61de2e4cb7abb2045df92282d8bd3283f77b13fd4cb5aa7",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Tang34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 73319,
+    "polygons": 69885,
+    "surface": {
+      "corners": 283598,
+      "corner_vertices_sha256": "4e2870e264130a767803717754f5eaab6b0920151e8997e85b9745921be1405a",
+      "polygon_starts_and_materials_sha256": "83712fdfb557111843fc68ad43673a865bc05146e47b6f02a904f7c798de8a99",
+      "color_srgb8_rgba_sha256": "61c20a741400bb6736cf2141d8d4d1b5dad01342c9a5712ffc75eb077757847d"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 22736,
+      "Skin35": 5342,
+      "Hair35": 33593,
+      "Metal35": 3358,
+      "Leather35": 2764,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -16.233,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -16.233,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -24.736,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -24.736,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -27.827999,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          -27.827999,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -9.276,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          -9.276,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -13.914,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          -13.914,
+          23.924999,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          16.233,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          16.233,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          24.736,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          24.736,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          27.827999,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          27.827999,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          9.276,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          9.276,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          13.914,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          13.914,
+          23.924999,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -8.503,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -8.503,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -8.503,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -8.503,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -8.503,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -8.503,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          8.503,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          8.503,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          8.503,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          8.503,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          8.503,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          8.503,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "7b8ca0e80ba5796a8e040d8eaa01c0b517970f78eb517f6e756d0b3e7a094517",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Zisu34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 64195,
+    "polygons": 60813,
+    "surface": {
+      "corners": 247242,
+      "corner_vertices_sha256": "e4e6e2590870212132b48a2e87c537f7d19890cbbed3a70eaea84131d3058e53",
+      "polygon_starts_and_materials_sha256": "97da42141e2885ca9b04d03205779e40bc2343d35111e4d0452dd16ebc8c538c",
+      "color_srgb8_rgba_sha256": "9b61c5c958c31caf6f43083eed0df1125c3269e2dc5b51959cb737e67a3a2613"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 22762,
+      "Skin35": 5342,
+      "Hair35": 24495,
+      "Metal35": 3358,
+      "Leather35": 2764,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -16.464001,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -16.464001,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -25.087999,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -25.087999,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -28.224001,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          -28.224001,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -9.408,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          -9.408,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -14.112,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          -14.112,
+          23.924999,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          16.464001,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          16.464001,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          25.087999,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          25.087999,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          28.224001,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          28.224001,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          9.408,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          9.408,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          14.112,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          14.112,
+          23.924999,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -8.624,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -8.624,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -8.624,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -8.624,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -8.624,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -8.624,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          8.624,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          8.624,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          8.624,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          8.624,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          8.624,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          8.624,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "2930228ce0c23bcd669cf64652a65bf25893cde6fe0486c36d8aeb7ae25a24e5",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Xia34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 58621,
+    "polygons": 55473,
+    "surface": {
+      "corners": 225490,
+      "corner_vertices_sha256": "4e892cec54bdd8aae9af5fb1a6eb88b4e5464bc310d505e29651d22af7f2be28",
+      "polygon_starts_and_materials_sha256": "e727ee54214c4effd1c7ae0c7dd5ec366b1bad9de2c986421ad61d0a50ec337f",
+      "color_srgb8_rgba_sha256": "41380006064ae95a5e37a9852917d808c55929e2f4c783722e14180f06abfb99"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 21484,
+      "Skin35": 5342,
+      "Hair35": 20433,
+      "Metal35": 3358,
+      "Leather35": 2764,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -17.976,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -17.976,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -27.392,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -27.392,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -30.816,
+          -4.35,
+          77.384003
+        ],
+        "tail": [
+          -30.816,
+          -4.35,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -10.272,
+          18.27,
+          100.143997
+        ],
+        "tail": [
+          -10.272,
+          18.27,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -15.408,
+          25.23,
+          63.728001
+        ],
+        "tail": [
+          -15.408,
+          25.23,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          17.976,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          17.976,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          27.392,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          27.392,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          30.816,
+          -4.35,
+          77.384003
+        ],
+        "tail": [
+          30.816,
+          -4.35,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          10.272,
+          18.27,
+          100.143997
+        ],
+        "tail": [
+          10.272,
+          18.27,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          15.408,
+          25.23,
+          63.728001
+        ],
+        "tail": [
+          15.408,
+          25.23,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -9.416,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -9.416,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -9.416,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -9.416,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -9.416,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -9.416,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          9.416,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          9.416,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          9.416,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          9.416,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          9.416,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          9.416,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "3aadc875b759f14cf013dee9ebdd5f77654f9511fb84c81f003772de8f0aef54",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Yan34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 57985,
+    "polygons": 54993,
+    "surface": {
+      "corners": 223430,
+      "corner_vertices_sha256": "b540c84d8734849f439496733cbe4063d50d40e6e340e8a01c3898276a53da0e",
+      "polygon_starts_and_materials_sha256": "625db43807b0951e1bd7469c80a897bbbd7765e416f5ea57cfce1130e62100c9",
+      "color_srgb8_rgba_sha256": "41b01b57805f061210abe1d4697bfa87ebccd80ac02a0626053cceb5487c1626"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 19924,
+      "Skin35": 5342,
+      "Hair35": 22239,
+      "Metal35": 2632,
+      "Leather35": 2764,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -17.681999,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -17.681999,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -26.944,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -26.944,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -30.312,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          -30.312,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -10.104,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          -10.104,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -15.156,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          -15.156,
+          23.924999,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          17.681999,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          17.681999,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          26.944,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          26.944,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          30.312,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          30.312,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          10.104,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          10.104,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          15.156,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          15.156,
+          23.924999,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -9.262,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -9.262,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -9.262,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -9.262,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -9.262,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -9.262,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          9.262,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          9.262,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          9.262,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          9.262,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          9.262,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          9.262,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "2d4e27a06504a69e0b0697bc66fe2956f4fb5b3240b1578e7e699ab37717bbd8",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Lu34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 53223,
+    "polygons": 50465,
+    "surface": {
+      "corners": 205014,
+      "corner_vertices_sha256": "9420e4c36bf867d27308a34dd8c5ff277b4761b5a1400fee9b5109f2c1864cac",
+      "polygon_starts_and_materials_sha256": "78f757ae0cc262615e2d6d851897629f2027612e768bbddbeb304b7993a32cc4",
+      "color_srgb8_rgba_sha256": "f1aa0749d55d058058b4ccf18b7fa7bcae8d5d1c14658e0746d1764af4f5e6e3"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 19052,
+      "Skin35": 5370,
+      "Hair35": 18555,
+      "Metal35": 2632,
+      "Leather35": 2764,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -16.485001,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -16.485001,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -25.120001,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -25.120001,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -28.26,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          -28.26,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -9.42,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          -9.42,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -14.13,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          -14.13,
+          23.924999,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          16.485001,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          16.485001,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          25.120001,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          25.120001,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          28.26,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          28.26,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          9.42,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          9.42,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          14.13,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          14.13,
+          23.924999,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -8.635,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -8.635,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -8.635,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -8.635,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -8.635,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -8.635,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          8.635,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          8.635,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          8.635,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          8.635,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          8.635,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          8.635,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "0bd6e415bb3e730dd7df376b6719b4c4fff8aa584ce6c3fe3c958a75b5cb1691",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Zhou34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 54153,
+    "polygons": 51265,
+    "surface": {
+      "corners": 208214,
+      "corner_vertices_sha256": "d16c2c05f5c48c0c44298e1d88db5e0529bcc2f12f6a7421d3052aa00fd7bdc8",
+      "polygon_starts_and_materials_sha256": "8209d590914fad12bcbcd40f56c861b4c2caa6e7e61716d6e4a01f161686e34b",
+      "color_srgb8_rgba_sha256": "1b591da8d7d77d75356f4b22bfae13b2b859242ec2dee68711ed7fc49d00f6ee"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 19852,
+      "Skin35": 5370,
+      "Hair35": 18555,
+      "Metal35": 2632,
+      "Leather35": 2764,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -20.454,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -20.454,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -31.167999,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -31.167999,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -35.063999,
+          -4.35,
+          77.384003
+        ],
+        "tail": [
+          -35.063999,
+          -4.35,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -11.688,
+          18.27,
+          100.143997
+        ],
+        "tail": [
+          -11.688,
+          18.27,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -17.532,
+          25.23,
+          63.728001
+        ],
+        "tail": [
+          -17.532,
+          25.23,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          20.454,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          20.454,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          31.167999,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          31.167999,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          35.063999,
+          -4.35,
+          77.384003
+        ],
+        "tail": [
+          35.063999,
+          -4.35,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          11.688,
+          18.27,
+          100.143997
+        ],
+        "tail": [
+          11.688,
+          18.27,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          17.532,
+          25.23,
+          63.728001
+        ],
+        "tail": [
+          17.532,
+          25.23,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -10.714,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -10.714,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -10.714,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -10.714,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -10.714,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -10.714,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          10.714,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          10.714,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          10.714,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          10.714,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          10.714,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          10.714,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "9d5333b372576a619669bc61a092bcce01f2e1e134dfbb62b8717bc3a950d07d",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Maple34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 57469,
+    "polygons": 54549,
+    "surface": {
+      "corners": 221654,
+      "corner_vertices_sha256": "8db5a1294f43a0248c4853b988b11f1d4674d50079b566b768aa8bbc377ad961",
+      "polygon_starts_and_materials_sha256": "27fe8cd693e50a6b224acaeb122f51e535a17e967507b10a2329ee5c1b048e18",
+      "color_srgb8_rgba_sha256": "0e2b2aee6bec69586b863622a03fd3aa9dcecf9a7059ded03ff3caf14c6d58c2"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 19480,
+      "Skin35": 5342,
+      "Hair35": 22239,
+      "Metal35": 2632,
+      "Leather35": 2764,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -17.01,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -17.01,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -25.92,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -25.92,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -29.16,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          -29.16,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -9.72,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          -9.72,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -14.58,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          -14.58,
+          23.924999,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          17.01,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          17.01,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          25.92,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          25.92,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          29.16,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          29.16,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          9.72,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          9.72,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          14.58,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          14.58,
+          23.924999,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -8.91,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -8.91,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -8.91,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          8.91,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          8.91,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          8.91,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "7bf84808be164d9c3b3e791c17ffd86d7f60306edc87ee42879d538c238de3d3",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  },
+  "Moon34": {
+    "blender": "5.2.2 LTS",
+    "source_sha256": "4f4fc0b25a38aa1679b4aae2293c248ad5f44dc54ccb787b43719a2c9eae5bfc",
+    "reference_sha256": "346429b56b40ce3d96f33a147ccc7c30d286b82fefa22f99d6e887eb0b4dbc38",
+    "vertices": 60379,
+    "polygons": 57163,
+    "surface": {
+      "corners": 232262,
+      "corner_vertices_sha256": "3c3ab5fa416bc8e7dac3d084f66577c8f25169d6f2c77802a583037a92d89f64",
+      "polygon_starts_and_materials_sha256": "32f3d5ed5ac64955737f8e55a21ca2238c56711017c50dc25bcbe87b28a3fa78",
+      "color_srgb8_rgba_sha256": "0eb9dc736e06c7274f3d6e16624676c91b0e255046c0f3139b5566fa1695c5c5"
+    },
+    "source_validated": true,
+    "reference_matches": true,
+    "fbx_roundtrip_validated": true,
+    "material_slots": [
+      "Cloth35",
+      "Skin35",
+      "Hair35",
+      "Metal35",
+      "Leather35",
+      "Eyes35"
+    ],
+    "material_faces": {
+      "Cloth35": 19930,
+      "Skin35": 5342,
+      "Hair35": 22239,
+      "Metal35": 4316,
+      "Leather35": 3244,
+      "Eyes35": 2092
+    },
+    "bones": {
+      "root": {
+        "parent": null,
+        "head": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "pelvis": {
+        "parent": "root",
+        "head": [
+          0.0,
+          -0.0,
+          84.211998
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          92.211998
+        ]
+      },
+      "spine": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          89.902
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          97.902
+        ]
+      },
+      "neck": {
+        "parent": "spine",
+        "head": [
+          0.0,
+          -0.0,
+          135.421997
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          143.421997
+        ]
+      },
+      "gaze": {
+        "parent": "neck",
+        "head": [
+          0.0,
+          -13.149,
+          152.600006
+        ],
+        "tail": [
+          0.0,
+          -13.149,
+          160.600006
+        ]
+      },
+      "armL": {
+        "parent": "spine",
+        "head": [
+          -17.01,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          -17.01,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowL": {
+        "parent": "armL",
+        "head": [
+          -25.92,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          -25.92,
+          0.0,
+          109.281998
+        ]
+      },
+      "handL": {
+        "parent": "elbowL",
+        "head": [
+          -29.16,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          -29.16,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkL": {
+        "parent": "spine",
+        "head": [
+          -9.72,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          -9.72,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailL": {
+        "parent": "silkL",
+        "head": [
+          -14.58,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          -14.58,
+          23.924999,
+          71.727997
+        ]
+      },
+      "armR": {
+        "parent": "spine",
+        "head": [
+          17.01,
+          -0.0,
+          126.318001
+        ],
+        "tail": [
+          17.01,
+          0.0,
+          134.317993
+        ]
+      },
+      "elbowR": {
+        "parent": "armR",
+        "head": [
+          25.92,
+          -0.0,
+          101.281998
+        ],
+        "tail": [
+          25.92,
+          0.0,
+          109.281998
+        ]
+      },
+      "handR": {
+        "parent": "elbowR",
+        "head": [
+          29.16,
+          -4.125,
+          77.384003
+        ],
+        "tail": [
+          29.16,
+          -4.125,
+          85.384003
+        ]
+      },
+      "silkR": {
+        "parent": "spine",
+        "head": [
+          9.72,
+          17.325001,
+          100.143997
+        ],
+        "tail": [
+          9.72,
+          17.325001,
+          108.143997
+        ]
+      },
+      "tailR": {
+        "parent": "silkR",
+        "head": [
+          14.58,
+          23.924999,
+          63.728001
+        ],
+        "tail": [
+          14.58,
+          23.924999,
+          71.727997
+        ]
+      },
+      "hem": {
+        "parent": "pelvis",
+        "head": [
+          0.0,
+          -0.0,
+          88.764
+        ],
+        "tail": [
+          0.0,
+          0.0,
+          96.764
+        ]
+      },
+      "hipL": {
+        "parent": "pelvis",
+        "head": [
+          -8.91,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeL": {
+        "parent": "hipL",
+        "head": [
+          -8.91,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleL": {
+        "parent": "kneeL",
+        "head": [
+          -8.91,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          -8.91,
+          0.0,
+          20.518
+        ]
+      },
+      "hipR": {
+        "parent": "pelvis",
+        "head": [
+          8.91,
+          -0.0,
+          81.935997
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          89.935997
+        ]
+      },
+      "kneeR": {
+        "parent": "hipR",
+        "head": [
+          8.91,
+          -0.0,
+          44.382
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          52.382
+        ]
+      },
+      "ankleR": {
+        "parent": "kneeR",
+        "head": [
+          8.91,
+          -0.0,
+          12.518
+        ],
+        "tail": [
+          8.91,
+          0.0,
+          20.518
+        ]
+      }
+    },
+    "fbx_sha256": "638cc070b8974701b942a9eff9250305c47e7bfb2125fd21071901aaaad8c7f9",
+    "fbx_surface_matches": true,
+    "fbx_max_bone_head_error_cm": 2.47955322265625e-05
+  }
+}
